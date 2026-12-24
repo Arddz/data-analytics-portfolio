@@ -97,8 +97,8 @@ The project applies the following analytical methods:
 country-development-analysis/
 ├── data/
 │   ├── Country-data.csv
-│   └── Hasil_Integrasi_SMT.csv
-├── Analisis_SMT_Kelompok_3.ipynb
+│   └── Hasil_Integrasi.csv
+├── analysis.ipynb
 ├── requirements.txt
 └── README.md
 ```
@@ -120,7 +120,7 @@ pip install -r requirements.txt
 
 ### 3. Run the notebook
 
-Open `Analisis_SMT_Kelompok_3.ipynb` using Jupyter Notebook or VS Code.
+Open `analysis.ipynb` using Jupyter Notebook or VS Code.
 
 The dataset should be placed inside the `data/` directory.
 
@@ -128,17 +128,11 @@ The dataset should be placed inside the `data/` directory.
 
 The integrated analysis dataset is exported as:
 
-`data/Hasil_Integrasi_SMT.csv`
+`data/Hasil_Integrasi.csv`
 
 The output contains the original country-level data along with the calculated PCA scores (PC1 and PC2).
 
 ## Acknowledgements
 
 This project was developed as part of a university group assignment.
-
-**Contributors:**  
-[Insert group members' names]
-
----
-
 *This project demonstrates the application of multivariate statistical methods and machine learning techniques in exploring international development patterns.*
